@@ -4,15 +4,17 @@
 
 **L’atelier des expériences reproductibles.** Une question, une manipulation courte et un résultat que quelqu’un d’autre peut contester.
 
-### Sur l’établi
+## Sur l’établi
 
-- [Double-Miroir](https://github.com/ThomasValbret/Double-Miroir) · Explorer les essais autour des agents.
-- [Omnitest](https://github.com/ThomasValbret/Omnitest) · Décrire une campagne et conserver de quoi la reprendre.
+| Projet | À explorer | Source |
+| --- | --- | --- |
+| [Sylve](https://github.com/ForgeandCraps/Sylve) | Composer un graphe d’agents dans une interface locale, puis suivre son exécution. | [Dépôt d’origine](https://github.com/ThomasValbret/Sylve) |
+| [Double-Miroir](https://github.com/ForgeandCraps/Double-Miroir) | Étudier la mémoire et la reprise d’une conversation avec outils en Python. | [Dépôt d’origine](https://github.com/ThomasValbret/Double-Miroir) |
 
-### Proposer un essai
+## Reproduire un résultat
 
-Dans le dépôt concerné, indiquer ce que l’on cherche à vérifier, la version utilisée et la commande minimale. Joindre le résultat attendu et le résultat observé, après avoir retiré les données personnelles et les secrets.
+1. [Comparer les branches](https://github.com/ForgeandCraps/.github/blob/main/BRANCHES.md) pour retrouver le bon état du code.
+2. Rejouer le cas minimal et noter la commande, le résultat attendu et le résultat observé.
+3. Pour une série d’essais, conserver les paramètres dans une fiche [Omnitest](https://github.com/ThomasValbret/Omnitest).
 
-*Workshop for experimental tools and reproducible tests.*
-
-[Profil et autres projets](https://github.com/ThomasValbret) · Les liens ci-dessus mènent aux dépôts d’origine.
+[Profil](https://github.com/ThomasValbret) · [NimWorld](https://github.com/nimWorld) · [Game Generation](https://github.com/Game-generation)
