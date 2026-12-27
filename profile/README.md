@@ -6,10 +6,12 @@
 
 ## Sur l’établi
 
-| Projet | À explorer | Source |
-| --- | --- | --- |
-| [Sylve](https://github.com/ForgeandCraps/Sylve) | Composer un graphe d’agents dans une interface locale, puis suivre son exécution. | [Dépôt d’origine](https://github.com/ThomasValbret/Sylve) |
-| [Double-Miroir](https://github.com/ForgeandCraps/Double-Miroir) | Étudier la mémoire et la reprise d’une conversation avec outils en Python. | [Dépôt d’origine](https://github.com/ThomasValbret/Double-Miroir) |
+| [![Sylve](https://raw.githubusercontent.com/ThomasValbret/ThomasValbret/main/images/Sylve.webp)](https://github.com/ForgeandCraps/Sylve) | [![Double-Miroir](https://raw.githubusercontent.com/ThomasValbret/ThomasValbret/main/images/Double-Miroir.webp)](https://github.com/ForgeandCraps/Double-Miroir) |
+| --- | --- |
+| **[Sylve](https://github.com/ForgeandCraps/Sylve)** | **[Double-Miroir](https://github.com/ForgeandCraps/Double-Miroir)** |
+| Tracer et exécuter des graphes d’agents dans une interface locale. | Retrouver le fil d’une conversation avec mémoire et outils. |
+
+Les cartes ouvrent les forks de travail. Pour retrouver les versions d’origine, voir [Sylve](https://github.com/ThomasValbret/Sylve) et [Double-Miroir](https://github.com/ThomasValbret/Double-Miroir).
 
 ## Reproduire un résultat
 
